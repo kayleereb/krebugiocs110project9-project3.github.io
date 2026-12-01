@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turtle Project</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Turtle Project</h1>
+    </header>
+
+    <!-- Project Description -->
+    <section>
+        <h2>About the Project</h2>
+        <p>This project is about creating a graphical scene using Python’s Turtle graphics
+module. I used the provided building block functions (draw_rectangle, draw_square,
+draw_triangle, draw_circle, draw_curve, etc.) to create functions that 
+draws composite shapes such as a boat, umbrella, birds, etc. I created my own defined functions such as draw_boat, 
+draw_umbrella, draw_bird, and draw_sandcastle to create a final scene that combines these shapes into a cohesive image.
+</p>
+    </section>
+
+    <!-- Code highlights -->
+    <section>
+        <h2>Sample Code</h2>
+        <p>
+            This function creates a boat shape using multiple overlapping shapes and also utilizing a previous defined function I created earlier in the code (draw_shape_at) that allows for flexible positioning and scaling.
+            <br><br>
+            • <strong>t</strong>: The turtle graphics object for drawing<br>
+            • <strong>x, y</strong>: Starting position coordinates for the boat<br>
+        </p>
+        
+        <div class="code-container">
+            <code><span class="keyword">def</span> <span class="function">draw_boat</span>(<span class="parameter">t</span>, <span class="parameter">x</span>, <span class='parameter'>y</span>)
+    <span class="comment">"""Draw a simple boat at the specified position"""</span>
+    <span class="function">jump_to</span>(<span class="parameter">t</span>, <span class="parameter">x</span>, <span class="parameter">y</span>)
+    <span class="parameter">t</span>.<span class="function">pencolor</span>(<span class="string">"brown"</span>)
+    
+    <span class="comment"># Draw boat base - a small rectangle</span>
+    <span class="function">draw_shape_at</span>(<span class="parameter">t</span>, <span class="parameter">draw_rectangle</span>, <span class="parameter">x</span>, <span class="parameter">y</span>, <span class="parameter">100</span>, <span class="parameter">10</span>, <span class="string">"saddlebrown"</span>)
+    
+   <span class="comment"># Draw boat mast - skinny rectangle coming up from boat base</span>
+   <span class="function">draw_shape_at</span>(<span class="parameter">t</span>, <span class="parameter">draw_rectangle</span>, <span class="parameter">x+50</span>, <span class="parameter">y + 100</span>, <span class="parameter">4</span>, <span class="parameter">100</span>, <span class="string">"saddlebrown"</span>)
+
+   <span class="comment"># Draw boat sail - triangle on top of mast</span>
+    <span class="function">draw_shape_at</span>(<span class="parameter">t</span>, <span class="parameter">draw_triangle</span>, <span class="parameter"></span>x + 5</span>, <span class="parameter">y + 50</span>, <span class="parameter">100</span>, <span class="string">"lavender"</span>)
+            </code>
+        </div>
+    </section>
+        
+    <!-- the scene -->
+    <section>
+        <h2>Final Scene</h2>
+        <p>Here's the completed turtle graphics scene featuring a sunset beach scene with birds, clouds, boat, sandcastle, umbrella, and beach balls:</p>
+        
+        <div class="scene-container">
+            <img src="turtle_scene.png" alt="Turtle Graphics Scene - A sunset beach scene with birds, clouds, boat, sandcastle, umbrella, and beach balls." class="scene-image">
+        </div>
+        
+        <p class="scene-description">
+            The scene combines multiple composite shapes created from basic turtle graphics functions. The beach scene uses rectangles and triangles, 
+            while the clouds are made from overlapping circles. The birds are drawn using a combination of curves, and the boat is constucted from rectangles and triangles as displayed in the sample code above. 
+            The final image is a calming sunset beach that demonstrates the power of turtle graphics and the creativity that can be achieved with simple shapes and functions.
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Kaylee Rebugio. All rights reserved.</p>
+    </footer>
+</body>
+</html>
